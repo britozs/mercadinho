@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>markteplace</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Ícone -->
+  <link rel="icon" href="icons/cart.svg" type="image/svg+xml">
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 🟣 TOPO -->
+  <header class="navbar">
+    <div class="logo">
+      <h1><span>BRITO OBRA</span></h1>
+    </div>
+
+    <div class="search-bar">
+      <input type="text" id="txtBuscar" placeholder="Buscar produtos, marcas...">
+      <button id="btnBuscar" title="Buscar">🔍</button>
+    </div>
+
+    <nav class="menu-actions">
+      <a href="carrinho.html" class="btn carrinho">🛍️ Carrinho</a>
+      <button id="btnAtualizar" class="btn atualizar">🔄 Atualizar</button>
+    </nav>
+  </header>
+
+  <!-- 🖼️ CARROSSEL -->
+  <section id="carrossel" class="carrossel">
+    <div class="slides">
+      <img src="banners/banner.png" alt="Promoção da semana">
+      <img src="banners/banner.jpg" alt="Descontos imperdíveis">
+      <img src="banners/banner3.jpg" alt="Ofertas em produtos frescos">
+    </div>
+  </section>
+
+  <!-- 🛍️ PRODUTOS -->
+  <main>
+    <h2 class="titulo-section">🛒 Produtos </h2>
+    <div id="produtos" class="produtos-container">
+      <!-- Produtos gerados dinamicamente -->
+    </div>
+  </main>
+
+  <!-- 📞 RODAPÉ -->
+  <footer>
+    <!-- Conteúdo do rodapé 
+    <div class="footer-content">
+      <p><strong>Mercado Brito</strong> — Seu mercado online de confiança</p>
+      <p>📍 Rua Central, 123 • Contato: (11) 99999-9999 • contato@mercadobrito.com</p>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Mercado Brito. Todos os direitos reservados.</p>
+    </div>
+  </footer>-->
+  <script type="module" src="script.js"></script>
+
+</body>
+</html>

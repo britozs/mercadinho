@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carrinho | Mercado Brito</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body class="corpo-carrinho">
+
+  <header class="navbar">
+    <div class="logo">
+      <h1>🛒 <span>Mercado Brito</span></h1>
+    </div>
+    <a href="index.html" class="btn-voltar">⬅️ Voltar às compras</a>
+  </header>
+
+  <main class="carrinho-layout">
+    <section class="secao-itens">
+      <h2>Itens no Carrinho</h2>
+      <div id="listaCarrinho" class="lista-carrinho">
+        </div>
+    </section>
+
+    <aside class="resumo-compra-card">
+      <h3>Resumo da compra</h3>
+      <div class="linha-resumo">
+        <span>Subtotal</span>
+        <span id="subtotal">R$ 0,00</span>
+      </div>
+      <hr>
+      <div class="linha-resumo total">
+        <span>Total</span>
+        <span id="total">R$ 0,00</span>
+      </div>
+      <button id="btnPagamento" class="btn-pagamento">💳 Ir para pagamento</button>
+    </aside>
+  </main>
+
+  <footer class="rodape-simples">
+    <p>© 2026 Mercado Brito — Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="carrinho.js"></script>
+</body>
+</html>
